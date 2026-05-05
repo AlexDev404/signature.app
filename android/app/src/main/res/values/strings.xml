@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Signature Capture</string>
+    <string name="title_activity_main">Signature Capture</string>
+    <string name="package_name">com.signature.capture</string>
+    <string name="custom_url_scheme">com.signature.capture</string>
+</resources>
